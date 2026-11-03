@@ -149,6 +149,8 @@ def set_all_location_rules(world: DQM2World) -> None:
     can_finish_ice_world = CanReachLocation(location_names.norden_boss_defeated) & \
                            CanReachLocation(location_names.westania_castle_boss_defeated) & \
                            CanReachLocation(location_names.estria_boss_defeated)
+    world.set_rule(world.get_location(location_names.spirit_spring_boss_defeated), can_finish_ice_world)
+    world.set_rule(world.get_location(location_names.spirit_spring_sky_shield), can_finish_ice_world)
     world.set_rule(world.get_location("Ice World Complete"), can_finish_ice_world)
 
     # Norden Castle
