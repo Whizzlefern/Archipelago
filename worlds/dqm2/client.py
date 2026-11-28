@@ -13,7 +13,7 @@ if TYPE_CHECKING:
 
 ROM_ADDRS = {
     "game_identifier": (0x0134, 0x06, "ROM"),
-    "slot_name": (0x3FFFF0, 0xF, "ROM"),
+    "slot_name": (0x3FFFF0, 0x10, "ROM"),
     "goal": (0x3FFFDF, 1, "ROM")
 }
 
