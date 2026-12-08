@@ -44,7 +44,7 @@ class DQM2Settings(settings.Group):
     cobi_rom_file: CobiRomFile = CobiRomFile(CobiRomFile.copy_to)
     tara_rom_file: TaraRomFile = TaraRomFile(TaraRomFile.copy_to)
     cobi_sprite: CobiSprite | str = "cobi"
-    tara_sprite: CobiSprite | str = "tara"
+    tara_sprite: TaraSprite | str = "tara"
 
 
 class DQM2WebWorld(WebWorld):
