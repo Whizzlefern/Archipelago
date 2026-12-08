@@ -123,6 +123,9 @@ def set_all_location_rules(world: DQM2World) -> None:
     world.set_rule(world.get_location(location_names.a_class), Has("Ice World Complete"))
     world.set_rule(world.get_location(location_names.s_class), Has("Sky World Complete"))
 
+    if world.options.goal == 1:
+        world.set_rule(world.get_location("S Class Master"), Has("Sky World Complete"))
+
     # Canal
     world.set_rule(world.get_location(location_names.canal_ne_vase_1), HAS_TIDAL_BELL)
     world.set_rule(world.get_location(location_names.canal_ne_vase_2), HAS_TIDAL_BELL)
