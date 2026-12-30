@@ -36,5 +36,5 @@ You can edit cosmetic options in the "host.yaml" file found in the Archipelago m
 3. Edit the values to your desired settings
 
 "**tara_sprite**" & "**cobi_sprite**" allow for the following choices:
-- cobi, tara, warubou, kameha, dad, mom
+- cobi, tara, warubou, kameha, dad, mom, horse, milly, skeleton, terry
 - More to come in the future!
