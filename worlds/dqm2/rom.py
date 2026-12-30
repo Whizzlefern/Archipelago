@@ -68,6 +68,7 @@ class DQM2PatchExtensions(APPatchExtension):
         except KeyError:
             sprite_value = sprite_dict[game_version]
         finally:
+            rom_data.write_byte(get_full_addr(0x04, 0x4b39), 0x18)
             rom_data.write_byte(get_full_addr(0x04, 0x4b43), sprite_value)
 
         rom_data.update_checksum()
