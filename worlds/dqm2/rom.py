@@ -58,7 +58,7 @@ class DQM2PatchExtensions(APPatchExtension):
         else:
             game_version = "cobi"
 
-        sprite = get_settings()["dqm2_options"][f"{game_version}_sprite"]
+        sprite = get_settings()["dqm2_options"][f"{game_version}_sprite"].lower()
         sprite_dict = {
             "cobi": 0x00, "tara": 0x01, "warubou": 0x02, "kameha": 0x03, "dad": 0x04, "mom": 0x05,
             "horse": 0x42, "milly": 0x43, "skeleton": 0x44, "terry": 0x5f
