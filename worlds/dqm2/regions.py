@@ -277,7 +277,7 @@ def connect_regions(world: DQM2World) -> None:
 def create_region(world: DQM2World, name: str):
     ret = DQM2Region(name, world.player, world.multiworld)
     for loc_name, loc_data in location_data.items():
-        if loc_data.region in name:
+        if loc_data.region == name:
             location = DQM2Location(world.player, loc_name, loc_data.address, ret)
             ret.locations.append(location)
 
