@@ -52,7 +52,7 @@ def set_all_entrance_rules(world: DQM2World) -> None:
     world.set_rule(world.get_entrance(entrance_names.greatlog_to_arena), Has("Oasis World Complete"))
     world.set_rule(world.get_entrance(entrance_names.greatlog_to_residential), Has("Oasis World Complete"))
     world.set_rule(world.get_entrance(entrance_names.greatlog_to_shops), Has("Oasis World Complete"))
-    world.set_rule(world.get_entrance(entrance_names.greatlog_to_stable), Has("Ice World Complete"))
+    world.set_rule(world.get_entrance(entrance_names.farm_to_stable), Has("Ice World Complete"))
     world.set_rule(world.get_entrance(entrance_names.greatlog_to_treetop), Has("Ice World Complete"))
     world.set_rule(world.get_entrance(entrance_names.greatlog_to_castle), Has("Sky World Complete"))
 

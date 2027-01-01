@@ -1,5 +1,6 @@
 # Greatlog
 greatlog = "GreatLog"
+farm = "Farm"
 stable = "Stable"
 arena = "Arena"
 residential = "Residential"

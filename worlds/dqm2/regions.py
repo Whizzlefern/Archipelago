@@ -18,6 +18,7 @@ class DQM2Region(Region):
 def create_regions(world: DQM2World) -> None:
     # GreatLog
     greatlog_region = create_region(world, rn.greatlog)
+    farm_region = create_region(world, rn.farm)
     stable_region = create_region(world, rn.stable)
     arena_region = create_region(world, rn.arena)
     residential_region = create_region(world, rn.residential)
@@ -78,6 +79,7 @@ def create_regions(world: DQM2World) -> None:
 
     world.multiworld.regions += [
         greatlog_region,
+        farm_region,
         stable_region,
         arena_region,
         residential_region,
@@ -184,7 +186,8 @@ def connect_regions(world: DQM2World) -> None:
     connect(world, world.player, en.greatlog_to_sky, rn.greatlog, rn.sky_world_entrance)
     connect(world, world.player, en.greatlog_to_limbo, rn.greatlog, rn.limbo_world)
 
-    connect(world, world.player, en.greatlog_to_stable, rn.greatlog, rn.stable)
+    connect(world, world.player, en.greatlog_to_farm, rn.greatlog, rn.farm)
+    connect(world, world.player, en.farm_to_stable, rn.farm, rn.stable)
     connect(world, world.player, en.greatlog_to_arena, rn.greatlog, rn.arena)
     connect(world, world.player, en.greatlog_to_residential, rn.greatlog, rn.residential)
     connect(world, world.player, en.greatlog_to_shops, rn.greatlog, rn.shops)
