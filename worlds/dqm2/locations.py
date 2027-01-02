@@ -31,9 +31,9 @@ class Flag:
 location_data = {
     # ==== GreatLog === #
     # Farm
+    ln.farm_dad_gift: LocationData(0x001, rn.farm, RomLoc(0x13, 0x5E29), Flag(0x100)),
     # TODO: In Game Modification
-    #    ln.farm_dad_gift: LocationData(0x001, rn.greatlog, RomLoc(0x13, 0x5E29), Flag(0x100)),
-    #    ln.farm_mom_gift 0x002, rn.greatlog, RomLoc(), Flag(0x1A7)
+    #    ln.farm_mom_gift 0x002, rn.farm, RomLoc(), Flag(0x1A7)
     ln.stable_vase_1: LocationData(0x003, rn.stable, RomLoc(0x13, 0x7AD1), Flag(0x13C)),
     ln.stable_vase_2: LocationData(0x004, rn.stable, RomLoc(0x13, 0x7AE2), Flag(0x13D)),
 
